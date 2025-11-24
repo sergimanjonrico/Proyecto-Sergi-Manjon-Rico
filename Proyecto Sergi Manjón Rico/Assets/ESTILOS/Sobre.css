@@ -1,0 +1,11 @@
+/* about.css - estilos de la página sobre nosotros */
+/* Comentarios: layout del equipo y uso de grid */
+
+.team{ padding:0.5rem 0; }
+.team-grid{ grid-template-columns: 1fr; gap:1rem; }
+.member{ padding:1rem; background:var(--card); border-radius:6px; }
+
+/* Media query para mejorar layout en pantallas grandes */
+@media (min-width:900px){
+  .team-grid{ grid-template-columns: repeat(2,1fr); }
+}

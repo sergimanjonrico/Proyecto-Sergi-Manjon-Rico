@@ -1,0 +1,30 @@
+/* productos.css - estilos para catálogo y tabla */
+/* Comentarios: usa grid para la sección de productos y estilos de tabla */
+
+.catalog{ padding:0.5rem 0; }
+.products-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-bottom:1rem;
+  font-size:0.95rem;
+}
+.products-table th,
+.products-table td{
+  border:1px solid rgba(0,0,0,0.08);
+  padding:0.5rem;
+  text-align:left;
+}
+
+/* Estilo para filas agotadas */
+.products-table tbody tr td:nth-child(4){
+  font-weight:600;
+}
+.products-table tbody tr td:nth-child(4):contains("Agotado"){ color:#b00; }
+
+/* Grid para tarjetas de producto */
+.products-grid{ grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:1rem; }
+
+/* Vídeo promocional responsivo */
+.promo-video{ max-width:100%; border-radius:6px; display:block; }
+
+/* Comentarios: fin productos.css */

@@ -1,0 +1,42 @@
+/* contacto.css - estilos del formulario */
+/* Comentarios: se usan pseudoelementos para decorar el formulario y pseudoclases para interacción */
+
+.contact-form{ padding:0.5rem 0; max-width:700px; margin:0 auto; }
+.form input, .form textarea, .form select{
+  width:100%;
+  padding:0.6rem;
+  margin-bottom:0.75rem;
+  border:1px solid rgba(0,0,0,0.12);
+  border-radius:6px;
+  background:transparent;
+  color:var(--text);
+  font-size:1rem;
+}
+
+/* Pseudoelemento para añadir un encabezado decorativo al formulario */
+.form::before{
+  content:"✉️ Contacta con nosotros";
+  display:block;
+  font-weight:600;
+  margin-bottom:0.5rem;
+}
+
+/* Pseudoclase hover en botón */
+.btn{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  padding:0.6rem 1rem;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:1rem;
+}
+.btn:hover{ opacity:0.92; }
+
+/* Estilos para inputs deshabilitados */
+input[disabled]{
+  opacity:0.6;
+  cursor:not-allowed;
+}
+
+/* Comentarios: fin contacto.css */

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Sergi Manjón Rico">
+  <meta name="description" content="Contacto Tienda-Sergi-Videojuegos.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda-Sergi-Videojuegos - Contacto</title>
+  <link rel="stylesheet" href="Assets/ESTILOS/Base.css">
+  <link rel="stylesheet" href="Assets/ESTILOS/Contacto.css">
+</head>
+<body>
+  <input type="checkbox" id="dark-toggle" class="dark-toggle-input" aria-hidden="true">
+  <div class="site">
+    <header class="site-header">
+      <div class="brand">
+        <img src="Assets/IMAGENES/logo.jpg" alt="Tienda-Sergi-Videojuegos logo" class="logo">
+        <h1>Tienda-Sergi-Videojuegos</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="Principal.html">Principal</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Sobre.html">Sobre Nosotros</a></li>
+          <li><a href="Contacto.html" class="active">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <label for="dark-toggle" class="dark-toggle-label" role="button" aria-pressed="false">Modo oscuro</label>
+      </div>
+    </header>
+
+    <main>
+      <section class="contact-form">
+        <h2>Contacto</h2>
+
+        <!-- Formulario con distintos tipos de input -->
+        <form action="#" method="post" class="form">
+          <label for="name">Nombre</label>
+          <input id="name" name="name" type="text" required placeholder="Tu nombre">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required placeholder="tu@ejemplo.com">
+
+          <label for="phone">Teléfono</label>
+          <input id="phone" name="phone" type="tel" placeholder="Opcional">
+
+          <label for="platform">Plataforma preferida</label>
+          <select id="platform" name="platform" required>
+            <option value="">Selecciona</option>
+            <option>PC</option>
+            <option>PS5</option>
+            <option>Xbox</option>
+            <option>Nintendo</option>
+          </select>
+
+          <label for="newsletter">Suscribirse al boletín</label>
+          <input id="newsletter" name="newsletter" type="checkbox">
+
+          <label for="message">Mensaje</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <label for="promo">Código promocional</label>
+          <input id="promo" name="promo" type="text" disabled value="NO-DISPONIBLE">
+
+          <button type="submit" class="btn">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Tienda-Sergi-Videojuegos</p>
+    </footer>
+  </div>
+</body>
+</html>

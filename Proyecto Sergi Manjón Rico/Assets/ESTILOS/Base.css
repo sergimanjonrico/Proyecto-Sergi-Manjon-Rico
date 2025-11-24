@@ -1,0 +1,140 @@
+/* base.css - reglas comunes a todo el sitio */
+/* Comentarios: variables, tipografía, layout general y comportamiento del toggle oscuro */
+
+/* Variables por defecto */
+:root{
+  --bg: #ffffff;
+  --text: #111111;
+  --accent: #ff3b3b;
+  --card: #f7f7f7;
+  --nav-height: 64px;
+  --radius: 8px;
+  --font-size-base: 1rem; /* 1rem = 16px */
+}
+
+/* Cuando el checkbox #dark-toggle está marcado, redefinimos variables en .site */
+.dark-toggle-input:checked + .site{
+  --bg: #0b0b0f;
+  --text: #e6e6e6;
+  --accent: #ff7b7b;
+  --card: #121217;
+}
+
+/* Modelo de caja y tipografía */
+*{ box-sizing: border-box; } /* uso del modelo de caja */
+html{ font-size:100%; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.4;
+  font-size:var(--font-size-base);
+}
+
+/* Contenedor principal que recibe variables del toggle */
+.site{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+
+/* Header sticky y flex */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:0.5rem 1rem;
+  background:var(--card);
+  position:sticky;
+  top:0;
+  z-index:1000;
+  height:var(--nav-height);
+  border-bottom:1px solid rgba(0,0,0,0.06);
+}
+
+/* Marca y logo */
+.brand{ display:flex; align-items:center; gap:0.75rem; }
+.logo{ width:48px; height:48px; object-fit:cover; border-radius:6px; }
+
+/* Navegación horizontal con flex */
+.main-nav ul{
+  display:flex;
+  gap:0.5rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.main-nav a{
+  text-decoration:none;
+  color:var(--text);
+  padding:0.4rem 0.75rem;
+  border-radius:6px;
+  transition: background .18s, color .18s;
+}
+
+/* Pseudoclase hover para interacción en enlaces */
+.main-nav a:hover,
+.main-nav a:focus{
+  background:var(--accent);
+  color:#fff;
+}
+
+/* Indicador de página activa */
+.main-nav a.active{
+  background:rgba(0,0,0,0.06);
+}
+
+/* Contenido principal */
+main{ flex:1; padding:1rem; }
+
+/* Tarjetas reutilizables */
+.card{
+  background:var(--card);
+  padding:1rem;
+  border-radius:var(--radius);
+  border:1px solid rgba(0,0,0,0.05);
+}
+
+/* Grid reutilizable */
+.grid{ display:grid; gap:1rem; }
+
+/* Footer */
+.site-footer{
+  padding:1rem;
+  text-align:center;
+  background:transparent;
+  border-top:1px solid rgba(0,0,0,0.04);
+}
+
+/* Botón de modo oscuro estilo label */
+.dark-toggle-label{
+  cursor:pointer;
+  padding:0.4rem 0.6rem;
+  border-radius:6px;
+  background:transparent;
+  border:1px solid rgba(0,0,0,0.06);
+  font-size:0.9rem;
+}
+
+/* Ocultar el input checkbox visualmente pero mantener accesible */
+.dark-toggle-input{
+  position:absolute;
+  left:-9999px;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+}
+
+/* Media queries para responsive */
+@media (min-width: 700px){
+  .featured.grid{ grid-template-columns: repeat(3, 1fr); }
+  .team-grid{ grid-template-columns: repeat(2, 1fr); }
+  .products-grid{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 699px){
+  .main-nav ul{ flex-direction:column; background:transparent; position:static; }
+}
+
+/* Comentarios: fin de base.css */

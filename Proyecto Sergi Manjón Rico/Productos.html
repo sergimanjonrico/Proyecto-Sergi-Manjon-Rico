@@ -1,0 +1,99 @@
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Sergi Manjón Rico">
+  <meta name="description" content="Catálogo de productos Tienda-Sergi-Videojuegos.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda-Sergi-Videojuegos - Productos</title>
+  <link rel="stylesheet" href="Assets/ESTILOS/Base.css">
+  <link rel="stylesheet" href="Assets/ESTILOS/Productos.css">
+</head>
+<body>
+  <input type="checkbox" id="dark-toggle" class="dark-toggle-input" aria-hidden="true">
+  <div class="site">
+    <header class="site-header">
+      <div class="brand">
+        <img src="Assets/IMAGENES/logo.jpg" alt="Tienda-Sergi-Videojuegos logo" class="logo">
+        <h1>Tienda-Sergi-Videojuegos</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="Principal.html">Principal</a></li>
+          <li><a href="Productos.html" class="active">Productos</a></li>
+          <li><a href="Sobre.html">Sobre Nosotros</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <label for="dark-toggle" class="dark-toggle-label" role="button" aria-pressed="false">Modo oscuro</label>
+      </div>
+    </header>
+
+    <main>
+      <section class="catalog">
+        <h2>Catálogo</h2>
+
+        <!-- Tabla de productos requerida -->
+        <table class="products-table" summary="Lista de productos con plataforma, precio y stock">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Plataforma</th>
+              <th>Precio</th>
+              <th>Stock</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>God of War Ragnarok</td>
+              <td>PS5</td>
+              <td>59.99€</td>
+              <td>Disponible</td>
+            </tr>
+            <tr>
+              <td>Halo Reach</td>
+              <td>Xbox</td>
+              <td>49.99€</td>
+              <td>Agotado</td>
+            </tr>
+            <tr>
+              <td>Dishonored 2</td>
+              <td>PC</td>
+              <td>19.99€</td>
+              <td>Disponible</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <section class="grid products-grid">
+          <article class="card">
+            <img src="Assets/IMAGENES/producto1.jpeg" alt="Juego A">
+            <h4>God of War Ragnarok</h4>
+            <p class="meta">Acción; 59.99€</p>
+          </article>
+
+          <article class="card">
+            <img src="Assets/IMAGENES/producto2.jpeg" alt="Juego B">
+            <h4>Halo Reach</h4>
+            <p class="meta">Aventura; 49.99€</p>
+          </article>
+        </section>
+      </section>
+
+      <section class="promo">
+        <h3>Vídeo promocional</h3>
+        <video controls class="promo-video">
+          <source src="Assets/IMAGENES/anuncio.png" type="video/mp4">
+          Tu navegador no soporta vídeo.
+        </video>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Tienda-Sergi-Videojuegos</p>
+    </footer>
+  </div>
+</body>
+</html>

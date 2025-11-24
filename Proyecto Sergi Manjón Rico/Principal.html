@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="author" content="Sergi Manjón Rico">
+  <meta name="description" content="Tienda online de videojuegos con ofertas y novedades.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tienda-Sergi-Videojuegos - Principal</title>
+  <link rel="stylesheet" href="Assets/ESTILOS/Base.css">
+  <link rel="stylesheet" href="Assets/ESTILOS/Principal.css">
+</head>
+<body>
+  <!-- Checkbox para modo oscuro sin JavaScript -->
+  <input type="checkbox" id="dark-toggle" class="dark-toggle-input" aria-hidden="true">
+  <div class="site">
+    <header class="site-header">
+      <div class="brand">
+        <!-- Logo dentro de la página (imagen local) -->
+        <img src="Assets/IMAGENES/logo.jpg" alt="Tienda-Sergi-Videojuegos logo" class="logo">
+        <h1>Tienda-Sergi-Videojuegos</h1>
+      </div>
+
+      <nav class="main-nav" role="navigation" aria-label="Menú principal">
+        <ul>
+          <li><a href="Principal.html" class="active">Principal</a></li>
+          <li><a href="Productos.html">Productos</a></li>
+          <li><a href="Sobre.html">Sobre Nosotros</a></li>
+          <li><a href="Contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="controls">
+        <!-- Label actúa como botón para el checkbox -->
+        <label for="dark-toggle" class="dark-toggle-label" role="button" aria-pressed="false">Modo oscuro</label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="Assets/IMAGENES/banner.avif" alt="Promoción de videojuegos" class="hero-img">
+        <div class="hero-text">
+          <h2>Las mejores ofertas en videojuegos</h2>
+          <p>Encuentra lanzamientos, clásicos y accesorios con envío rápido.</p>
+        </div>
+      </section>
+
+      <section class="featured grid">
+        <h3>Destacados</h3>
+        <article class="card">
+          <img src="Assets/IMAGENES/producto1.jpeg" alt="Juego A">
+          <h4>God of War Ragnarok</h4>
+          <p class="meta">Acción; <strong>59.99€</strong></p>
+        </article>
+
+        <article class="card">
+          <img src="Assets/IMAGENES/producto2.jpeg" alt="Juego B">
+          <h4>Halo Reach</h4>
+          <p class="meta">Aventura; <strong>49.99€</strong></p>
+        </article>
+
+        <article class="card">
+          <img src="Assets/IMAGENES/producto3.jpeg" alt="Juego C">
+          <h4>Dishonored 2</h4>
+          <p class="meta">Indie; <strong>19.99€</strong></p>
+        </article>
+      </section>
+
+      <section class="info">
+        <h3>¿Por qué elegirnos?</h3>
+        <ul>
+          <li>Envío rápido</li>
+          <li>Garantía de 30 días</li>
+          <li>Soporte 24/7</li>
+        </ul>
+
+        <h3>Cómo funciona</h3>
+        <ol>
+          <li>Busca</li>
+          <li>Compra</li>
+          <li>Disfruta</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2025 Tienda-Sergi-Videojuegos</p>
+    </footer>
+  </div>
+</body>
+</html>
